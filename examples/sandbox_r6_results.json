@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "case": "discount",
+      "full_bytes": 7231,
+      "optimized_bytes": 51,
+      "before": [
+        0,
+        1
+      ],
+      "after": [
+        1,
+        1
+      ],
+      "requirement_retained": true,
+      "fallback": false
+    },
+    {
+      "case": "empty",
+      "full_bytes": 7240,
+      "optimized_bytes": 60,
+      "before": [
+        1,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "requirement_retained": true,
+      "fallback": false
+    },
+    {
+      "case": "boundary",
+      "full_bytes": 7225,
+      "optimized_bytes": 45,
+      "before": [
+        1,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "requirement_retained": true,
+      "fallback": false
+    },
+    {
+      "case": "unicode",
+      "full_bytes": 7242,
+      "optimized_bytes": 62,
+      "before": [
+        0,
+        1
+      ],
+      "after": [
+        1,
+        1
+      ],
+      "requirement_retained": true,
+      "fallback": false
+    },
+    {
+      "case": "negative",
+      "full_bytes": 7228,
+      "optimized_bytes": 48,
+      "before": [
+        1,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "requirement_retained": true,
+      "fallback": false
+    },
+    {
+      "case": "dynamic",
+      "full_bytes": 7298,
+      "optimized_bytes": 7298,
+      "before": [
+        1,
+        2
+      ],
+      "after": [
+        2,
+        2
+      ],
+      "requirement_retained": true,
+      "fallback": true
+    }
+  ],
+  "negative_control": [
+    {
+      "case": "discount",
+      "requirement_retained": false
+    },
+    {
+      "case": "empty",
+      "requirement_retained": false
+    },
+    {
+      "case": "boundary",
+      "requirement_retained": false
+    },
+    {
+      "case": "unicode",
+      "requirement_retained": false
+    },
+    {
+      "case": "negative",
+      "requirement_retained": false
+    },
+    {
+      "case": "dynamic",
+      "requirement_retained": false
+    }
+  ],
+  "full_bytes": 43464,
+  "optimized_bytes": 7564,
+  "reduction_pct": 82.59709184612552,
+  "tests_before": 4,
+  "tests_after": 10,
+  "tests_total": 10,
+  "limitations": "Oracle selection and predetermined patches; no LLM A/B or real tool execution. Bytes not tokens."
+}
