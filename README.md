@@ -14,3 +14,6 @@ I selected tasks, supplied constraints, reviewed outputs, challenged conclusions
 
 ## Evidence and limits
 See `evaluation-template.md` for a reusable evaluation record. The example is summarized from the project discussion and internal charter; original artwork, personal account details and private conversation logs are not included. No claim of professional annotation experience, model training, or general model ranking is made.
+
+## Archived synthetic evaluation exercise (R6)
+[`examples/sandbox_r6.py`](examples/sandbox_r6.py) and its [saved results](examples/sandbox_r6_results.json) are original artifacts from the earlier workflow research, included here because they demonstrate regression evaluation and negative controls. Six synthetic cases cover currency rounding, empty inputs, boundaries, Unicode, negative numbers and dynamic dispatch. Historical results record 4/10 assertions passing before predetermined patches and 10/10 after them; dropping the requirement fails its preservation checks. These are tests of fixed fixtures, **not independent LLM outputs or model performance scores**. The script executes only its hardcoded source fixtures via `exec`; never substitute untrusted code. Running it overwrites the adjacent result file. No rerun was performed for this release. Python standard library only. No open-source license has been assigned.
